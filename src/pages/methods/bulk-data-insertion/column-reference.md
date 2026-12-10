@@ -47,7 +47,7 @@ Column header name | Description
 `linkType` | The type of link. Defaults to `o` (custom link) if this field is empty and `linkName` contains a value. Valid column values:\<ul\>\<li\>`d`: Download link\</li\>\<li\>`e`: Exit link\</li\>\<li\>`o`: Custom link\</li\>\</ul\>In the `queryString` column, use the query-string forms instead: `lnk_d`, `lnk_e`, or `lnk_o`.
 `linkURL` | The link URL.
 `list1` - `list3` | [List variables](https://experienceleague.adobe.com/en/docs/analytics/implementation/vars/page-vars/list).
-`marketingCloudVisitorID` | The unique identifier used with the [Adobe Visitor Identity Service](https://experienceleague.adobe.com/en/docs/id-service/using/home).
+`marketingCloudVisitorID` | The unique identifier used with the [Adobe Visitor ID Service](https://experienceleague.adobe.com/en/docs/id-service/using/home).
 `pageName` | The [Page](https://experienceleague.adobe.com/en/docs/analytics/components/dimensions/page) dimension.
 `pageType` | The [`pageType`](https://experienceleague.adobe.com/en/docs/analytics/implementation/vars/page-vars/pagetype) implementation variable. Set to the string value `"errorPage"` on any error pages, such as a 404 or 503 error.
 `pageURL` | The [Page URL](https://experienceleague.adobe.com/en/docs/analytics/components/dimensions/page-url) dimension.

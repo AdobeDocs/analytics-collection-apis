@@ -127,7 +127,7 @@ Status appears in the `<visitor>` body, not in headers, and a hit that fails val
 
 ## Validation and failures
 
-Whatever the response type, a `2xx` status confirms only that the request was *received*, not that the hit passed validation or appeared in reporting. How a failure is surfaced depends on the HTTP method and the response type: a failure **reason** is computed only for `POST` requests, so `GET` responses never return one. The surest confirmation is to inspect the request with a [packet monitor](https://experienceleague.adobe.com/en/docs/analytics/implementation/validate/packet-monitor) as you send it, or to check for the data in Adobe Analytics reporting.
+Whatever the response type, a `2xx` status confirms only that the request was *received*, not that the hit passed validation or appeared in reporting. How a failure is surfaced depends on the HTTP method and the response type: a failure **reason** is computed only for `POST` requests, so `GET` responses never return one. The surest confirmation is to [inspect the request](https://experienceleague.adobe.com/en/docs/experience-platform/collection/debugging/inspect-requests#mobile-server) as you send it, or to check for the data in Adobe Analytics reporting.
 
 For what each failure reason means and how to resolve it, see [Troubleshooting](troubleshooting.md#hit-returns-a-failure-status).
 

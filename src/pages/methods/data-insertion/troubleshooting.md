@@ -10,7 +10,7 @@ keywords:
 
 # Troubleshoot Data Insertion API requests
 
-Use the following sections to determine why a request was rejected, why a hit failed or was dropped, or why data was recorded differently than you expected. To see exactly what you sent and what the server returned, inspect the request with a [packet analyzer](https://experienceleague.adobe.com/en/docs/analytics/implementation/validate/packet-monitor).
+Use the following sections to determine why a request was rejected, why a hit failed or was dropped, or why data was recorded differently than you expected. To see exactly what you sent and what the server returned, [inspect the request](https://experienceleague.adobe.com/en/docs/experience-platform/collection/debugging/inspect-requests#mobile-server) with your runtime's HTTP instrumentation or an HTTP debugging proxy.
 
 ## HTTP response codes
 

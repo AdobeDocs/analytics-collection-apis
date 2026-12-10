@@ -161,5 +161,5 @@ curl -X POST "https://{uri}/api/v1/sessions/{sid}/events" \
 
 * [Request parameters](parameters.md)
 * [Events endpoint](events.md)
-* [Media Edge API](https://developer.adobe.com/data-collection-apis/docs/api/media-edge/)
+* [Media Edge API](https://developer.adobe.com/data-collection-apis/docs/api/media-edge)
 * [Adobe Analytics source connector for report suite data](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/analytics)
